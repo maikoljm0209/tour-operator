@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora el Mundo - Agencia de Viajes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Explora el Mundo</h1>
+        <nav>
+            <ul>
+                <li><a href="#destinos" class="enlace">Destinos</a></li>
+                <li><a href="#paquetes" class="enlace">Paquetes</a></li>
+                <li><a href="#testimonios" class="enlace">Testimonios</a></li>
+                <li><a href="#contacto" class="enlace">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+   
+    <main>
+        <section id="destinos">
+            <h2 class="subtitulo">Destinos Populares</h2>
+            <div class="galeria">
+                <!-- Agrega tus imágenes de destinos aquí -->
+                <img src="./resource/images/torre.jpg" alt="Destino 1">
+                <img src="./resource/images/safari africa.jpg">
+                <img src="./resource/images/inglaterra.png">
+            </div>
+            <p>Descripción de los destinos populares...</p>
+        </section>
+
+        <section id="paquetes">
+            <h2 class="subtitulo">Paquetes de Viaje</h2>
+            <div class="paquetes">
+                <div class="paquete">
+                    <img src="./resource/images/EUROPA-TOURS.jpg" alt="Paquete 1">
+                    <h3>Tour por Europa</h3>
+                    <p>Duración: 15 días</p>
+                    <p>Precio: $2000</p>
+                    <div class="estrellas">★★★★★</div> 
+                </div>
+                <div class="paquete">
+                    <img src="./resource/images/Crucero-por-el-Caribe.jpg" alt="Paquete 2">
+                    <h3>Crucero por el Caribe</h3>
+                    <p>Duración: 7 días</p>
+                    <p>Precio: $1500</p>
+                    <div class="estrellas">★★★★☆</div>
+                </div>
+                <div class="paquete">
+                    <img src="./resource/images/escape.jpg" alt="Paquete 3">
+                    <h3>Escapada de fin de semana</h3>
+                    <p>Duración: 3 días</p>
+                    <p>Precio: $500</p>
+                    <div class="estrellas">★★★★☆</div>
+                </div>
+                <div class="paquete">
+                    <img src="./resource/images/aventura.jpg" alt="Paquete 4">
+                    <h3>Aventura en la Selva</h3>
+                    <p>Duración: 10 días</p>
+                    <p>Precio: $1800</p>
+                    <div class="estrellas">★★★★★</div>
+                </div>
+                <div class="paquete">
+                    <img src="./resource/images/safari.jpg" alt="Paquete 5">
+                    <h3>Safari en África</h3>
+                    <p>Duración: 12 días</p>
+                    <p>Precio: $2500</p>
+                    <div class="estrellas">★★★★★</div>
+                </div>
+                <div class="paquete">
+                    <img src="./resource/images/tibet.jpg" alt="Paquete 6">
+                    <h3>Turismo Cultural en Asia</h3>
+                    <p>Duración: 20 días</p>
+                    <p>Precio: $3000</p>
+                    <div class="estrellas">★★★★★</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios">
+            <h2 class="subtitulo">Testimonios</h2>
+            <div class="testimonios">
+                <div class="testimonio">
+                    <p>"Un viaje increíble, todo fue perfecto!"</p>
+                    <p>- Cliente Satisfecho 1</p>
+                    <img src="./resource/images/avatar.png" alt="Cliente 1" class="testimonio-img">
+                </div>
+                <div class="testimonio">
+                    <p>"La mejor agencia de viajes que he utilizado."</p>
+                    <p>- Cliente Satisfecho 2</p>
+                    <img src="./resource/images/avatar.png" alt="Cliente 2" class="testimonio-img">
+                </div>
+                <div class="testimonio">
+                    <p>"Servicio excelente y destinos maravillosos."</p>
+                    <p>- Cliente Satisfecho 3</p>
+                    <img src="./resource/images/avatar.png" alt="Cliente 3" class="testimonio-img">
+                </div>
+                <div class="testimonio">
+                    <p>"Todo fue organizado de manera impecable."</p>
+                    <p>- Cliente Satisfecho 4</p>
+                    <img src="./resource/images/avatar.png" alt="Cliente 4" class="testimonio-img">
+                </div>
+                <div class="testimonio">
+                    <p>"Nos ayudaron a elegir el destino perfecto."</p>
+                    <p>- Cliente Satisfecho 5</p>
+                    <img src="./resource/images/avatar.png" alt="Cliente 5" class="testimonio-img">
+                </div>
+                <div class="testimonio">
+                    <p>"Recomiendo esta agencia sin dudarlo."</p>
+                    <p>- Cliente Satisfecho 6</p>
+                    <img src="./resource/images/avatar.png" alt="Cliente 6" class="testimonio-img">
+                </div>
+            </div>
+        </section>        
+    </main>
+    
+    <footer id="contacto">
+        <h2 class="subtitulo" style="color: #ffffff">Contacto</h2>
+        <p>Teléfono: +506 4568 7890</p>
+        <p>Email: info@exploraelmundo.com</p>
+        <form action="">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Nombre Completo"> 
+    
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Correo Electrónico">
+    
+            <label for="mensaje">Mensaje:</label>
+            <textarea name="mensaje" id="mensaje" placeholder="Escriba su consulta"></textarea>
+    
+            <button type="submit">Enviar</button>
+        </form>
+        <div>
+            <!-- <p class="m-0 text-white">&copy; CopyRight <script>
+                document.write(new Date().getFullYear())
+            </script><a href="#"></a> Todos los derechos reservados. Página Creada por Maikol Jimémez <strong> para practicas de QA Testing</strong> <a href="#"></a>
+            </p> -->
+            <p class="text-center text-muted">&copy;
+                <script>
+                    const today = new Date();
+                    document.write(today.toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" }));
+                </script>.
+                Página Creada por <a href="https://maikoljm0209.github.io/cv-maikoljm/">Maikol Jiménez para <em>Practicas de QA Testing</em></a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
